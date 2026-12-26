@@ -1,60 +1,150 @@
-# CodeIgniter 4 Framework
+# Online Examination System
 
-## What is CodeIgniter?
+A web-based Online Examination System developed using **CodeIgniter 4, PHP, MySQL, HTML, CSS, and JavaScript**.
 
-CodeIgniter is a PHP full-stack web framework that is light, fast, flexible and secure.
-More information can be found at the [official site](https://codeigniter.com).
+This system provides a platform for conducting online examinations and managing students, teachers, subjects, and examination activities.
 
-This repository holds the distributable version of the framework.
-It has been built from the
-[development repository](https://github.com/codeigniter4/CodeIgniter4).
+## Project Overview
 
-More information about the plans for version 4 can be found in [CodeIgniter 4](https://forum.codeigniter.com/forumdisplay.php?fid=28) on the forums.
+The Online Examination System is designed to simplify the examination process. It provides separate functionalities for administrators, teachers, and students.
 
-You can read the [user guide](https://codeigniter.com/user_guide/)
-corresponding to the latest version of the framework.
+## Key Features
 
-## Important Change with index.php
+### Admin Module
+- Admin login
+- Admin dashboard
+- Student management
+- Teacher management
+- Subject management
+- Course and examination management
+- View student and examination details
 
-`index.php` is no longer in the root of the project! It has been moved inside the *public* folder,
-for better security and separation of components.
+### Teacher Module
+- Teacher login
+- Manage examination-related activities
+- Manage questions and examination details
 
-This means that you should configure your web server to "point" to your project's *public* folder, and
-not to the project root. A better practice would be to configure a virtual host to point there. A poor practice would be to point your web server to the project root and expect to enter *public/...*, as the rest of your logic and the
-framework are exposed.
+### Student Module
+- Student registration and login
+- Student dashboard
+- View available examinations
+- Attempt online examinations
+- View examination results
 
-**Please** read the user guide for a better explanation of how CI4 works!
+## Technologies Used
 
-## Repository Management
+| Technology | Purpose |
+|---|---|
+| PHP | Backend Development |
+| CodeIgniter 4 | PHP Framework |
+| MySQL | Database |
+| HTML | Web Page Structure |
+| CSS | Styling |
+| JavaScript | Frontend Functionality |
+| Bootstrap | Responsive UI |
 
-We use GitHub issues, in our main repository, to track **BUGS** and to track approved **DEVELOPMENT** work packages.
-We use our [forum](http://forum.codeigniter.com) to provide SUPPORT and to discuss
-FEATURE REQUESTS.
+## System Requirements
 
-This repository is a "distribution" one, built by our release preparation script.
-Problems with it can be raised on our forum, or as issues in the main repository.
+- PHP 8.1 or higher
+- MySQL
+- Apache Server
+- XAMPP
+- Composer
+- PHP Extensions: `intl`, `mbstring`
 
-## Contributing
+## Installation and Setup
 
-We welcome contributions from the community.
+Follow these steps to run the project locally.
 
-Please read the [*Contributing to CodeIgniter*](https://github.com/codeigniter4/CodeIgniter4/blob/develop/CONTRIBUTING.md) section in the development repository.
+### 1. Clone the Repository
 
-## Server Requirements
+```bash
+git clone https://github.com/Afrinshaikh17/Online-Examination-System-.git
+```
 
-PHP version 8.1 or higher is required, with the following extensions installed:
+### 2. Move Project Folder
 
-- [intl](http://php.net/manual/en/intl.requirements.php)
-- [mbstring](http://php.net/manual/en/mbstring.installation.php)
+Move the project folder into:
 
-> [!WARNING]
-> - The end of life date for PHP 7.4 was November 28, 2022.
-> - The end of life date for PHP 8.0 was November 26, 2023.
-> - If you are still using PHP 7.4 or 8.0, you should upgrade immediately.
-> - The end of life date for PHP 8.1 will be December 31, 2025.
+```text
+C:\xampp\htdocs\
+```
 
-Additionally, make sure that the following extensions are enabled in your PHP:
+### 3. Start XAMPP
 
-- json (enabled by default - don't turn it off)
-- [mysqlnd](http://php.net/manual/en/mysqlnd.install.php) if you plan to use MySQL
-- [libcurl](http://php.net/manual/en/curl.requirements.php) if you plan to use the HTTP\CURLRequest library
+Start the following services:
+- Apache
+- MySQL
+
+### 4. Install Dependencies
+
+Open the project folder in the terminal and run:
+
+```bash
+composer install
+```
+
+### 5. Configure Environment
+
+Copy the `env` file and rename the copy to `.env`.
+
+Update the database configuration in `.env` according to your local MySQL settings.
+
+### 6. Create Database
+
+- Open phpMyAdmin.
+- Create a new MySQL database.
+- Import the provided SQL database file.
+- Update the database name and credentials in `.env`.
+
+### 7. Run the Project
+
+From the project directory, execute:
+
+```bash
+php spark serve
+```
+
+Open your browser and visit:
+
+```text
+http://localhost:8080
+```
+
+## Project Structure
+
+```text
+Online-Examination-System/
+│
+├── app/
+│   ├── Controllers/
+│   ├── Models/
+│   ├── Views/
+│   └── Config/
+│
+├── public/
+├── system/
+├── tests/
+├── writable/
+│
+├── composer.json
+├── spark
+├── README.md
+└── .gitignore
+```
+
+## Database
+
+The project uses MySQL to store application data, including student, teacher, subject, and examination information.
+
+## Author
+
+**Afrin Shaikh**
+
+MCA Student | Aspiring IT Professional
+
+GitHub: [Afrinshaikh17](https://github.com/Afrinshaikh17)
+
+---
+
+*This project was developed as part of academic learning to gain practical experience in PHP, CodeIgniter, MySQL, and web application development.*
