@@ -148,3 +148,13 @@ GitHub: [Afrinshaikh17](https://github.com/Afrinshaikh17)
 ---
 
 *This project was developed as part of academic learning to gain practical experience in PHP, CodeIgniter, MySQL, and web application development.*
+## Project Screenshots
+
+### Admin Dashboard Page
+![Admin Dashboard](screenshots/admin.png)
+
+### Home page
+![Home page](screenshots/home.png)
+
+### Student Dashboard
+![Student Dashboard](screenshots/student.png)
